@@ -1,0 +1,39 @@
+# Node.js
+# ========================
+# Node.js and npm related files
+node_modules/
+npm-debug.log
+.npm/
+.env
+
+# Logs and temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mac and Linux temporary files
+.DS_Store
+*.swp
+.Trash-*
+
+# Frontend specific files
+# ========================
+# React build output
+/client/build/
+
+# Frontend node_modules
+/client/node_modules/
+/client/.env.local
+
+# Backend specific files
+# ========================
+# Backend node_modules
+/server/node_modules/
+/server/.env
